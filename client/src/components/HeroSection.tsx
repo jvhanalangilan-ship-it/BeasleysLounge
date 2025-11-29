@@ -22,7 +22,7 @@ export default function HeroSection() {
 
       <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <p className="text-amber-300 font-medium tracking-widest uppercase text-sm mb-4">
-          Est. 2018
+          Est. 2012
         </p>
         <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
           Beasley's Lounge
@@ -59,7 +59,7 @@ export default function HeroSection() {
             <span>Open Now</span>
           </div>
           <span className="opacity-50">|</span>
-          <span>Family-Owned Since 2018</span>
+          <span>Canadian-Owned Since 2012</span>
         </div>
       </div>
 

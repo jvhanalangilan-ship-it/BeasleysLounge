@@ -98,8 +98,8 @@ export default function Footer() {
               </li>
             </ul>
             <div className="mt-6 text-sm text-background/70">
-              <p>123 Main Street</p>
-              <p>Downtown District, NY 10001</p>
+              <p>4553 Greig Ave</p>
+              <p>Terrace, BC, Canada</p>
               <p className="mt-2">(123) 456-7890</p>
             </div>
           </div>

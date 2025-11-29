@@ -61,8 +61,8 @@ export default function LocationSection() {
                 <div>
                   <p className="font-medium text-foreground">Address</p>
                   <p className="text-muted-foreground">
-                    123 Main Street, Suite 100<br />
-                    Downtown District, NY 10001
+                    4553 Greig Ave<br />
+                    Terrace, BC, Canada
                   </p>
                 </div>
               </div>

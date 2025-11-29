@@ -16,11 +16,11 @@ export default function AboutSection() {
               <p>
                 Beasley's Lounge &amp; Grill was born from a simple idea: what if we
                 brought the rich, aromatic spices of India together with the
-                comfort of classic American bar food?
+                comfort of classic pub favorites?
               </p>
               <p>
-                Founded in 2018 by the Beasley family, our restaurant has become
-                a beloved neighborhood gathering spot. Whether you're craving our
+                Founded in 2012 by the Beasley family, our restaurant has become
+                a beloved Terrace gathering spot. Whether you're craving our
                 signature Butter Chicken, sharing a plate of loaded nachos with
                 friends, or enjoying a Masala Old Fashioned at our bar, you'll
                 find something to love.
@@ -35,7 +35,7 @@ export default function AboutSection() {
 
             <div className="grid grid-cols-3 gap-6 mt-8 pt-8 border-t border-border">
               <div className="text-center">
-                <p className="font-serif text-3xl font-bold text-primary">7+</p>
+                <p className="font-serif text-3xl font-bold text-primary">13+</p>
                 <p className="text-sm text-muted-foreground">Years Serving</p>
               </div>
               <div className="text-center">
@@ -57,8 +57,8 @@ export default function AboutSection() {
                 className="w-full rounded-lg object-cover aspect-[4/3]"
               />
               <div className="absolute -bottom-6 -left-6 bg-primary text-primary-foreground p-6 rounded-lg hidden sm:block">
-                <p className="font-serif text-2xl font-bold">Est. 2018</p>
-                <p className="text-sm opacity-90">Family Owned</p>
+                <p className="font-serif text-2xl font-bold">Est. 2012</p>
+                <p className="text-sm opacity-90">Canadian Owned</p>
               </div>
             </div>
           </div>
