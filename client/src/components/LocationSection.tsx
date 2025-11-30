@@ -2,15 +2,14 @@ import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Clock, MapPin, Phone, Mail } from "lucide-react";
 
-// todo: remove mock functionality
 const hours = [
-  { day: "Monday", time: "Closed" },
-  { day: "Tuesday", time: "4:00 PM - 10:00 PM" },
-  { day: "Wednesday", time: "4:00 PM - 10:00 PM" },
+  { day: "Monday", time: "4:00 PM - 11:00 PM" },
+  { day: "Tuesday", time: "4:00 PM - 11:00 PM" },
+  { day: "Wednesday", time: "4:00 PM - 11:00 PM" },
   { day: "Thursday", time: "4:00 PM - 11:00 PM" },
-  { day: "Friday", time: "4:00 PM - 12:00 AM" },
-  { day: "Saturday", time: "12:00 PM - 12:00 AM" },
-  { day: "Sunday", time: "12:00 PM - 9:00 PM" },
+  { day: "Friday", time: "4:00 PM - 11:00 PM" },
+  { day: "Saturday", time: "4:00 PM - 11:00 PM" },
+  { day: "Sunday", time: "Closed" },
 ];
 
 export default function LocationSection() {

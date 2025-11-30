@@ -1,7 +1,29 @@
+import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import heroImage from "@assets/generated_images/cozy_restaurant_lounge_interior.png";
 
+function checkIfOpen(): boolean {
+  const now = new Date();
+  const day = now.getDay();
+  const hour = now.getHours();
+  const minutes = now.getMinutes();
+  const currentTime = hour + minutes / 60;
+
+  if (day === 0) return false;
+
+  return currentTime >= 16 && currentTime < 23;
+}
+
 export default function HeroSection() {
+  const [isOpen, setIsOpen] = useState(checkIfOpen());
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setIsOpen(checkIfOpen());
+    }, 60000);
+    return () => clearInterval(interval);
+  }, []);
+
   const scrollToSection = (href: string) => {
     const element = document.querySelector(href);
     if (element) {
@@ -55,8 +77,8 @@ export default function HeroSection() {
 
         <div className="mt-16 flex items-center justify-center gap-8 text-gray-300 text-sm">
           <div className="flex items-center gap-2">
-            <div className="w-2 h-2 rounded-full bg-green-400" />
-            <span>Open Now</span>
+            <div className={`w-2 h-2 rounded-full ${isOpen ? "bg-green-400" : "bg-red-400"}`} />
+            <span>{isOpen ? "Open Now" : "Closed Now"}</span>
           </div>
           <span className="opacity-50">|</span>
           <span>Canadian-Owned Since 2012</span>

@@ -77,24 +77,12 @@ export default function Footer() {
             <h4 className="font-semibold text-lg mb-4">Hours</h4>
             <ul className="space-y-2 text-background/70 text-sm">
               <li className="flex justify-between gap-4">
-                <span>Mon</span>
-                <span>Closed</span>
-              </li>
-              <li className="flex justify-between gap-4">
-                <span>Tue-Wed</span>
-                <span>4PM-10PM</span>
-              </li>
-              <li className="flex justify-between gap-4">
-                <span>Thu</span>
+                <span>Mon-Sat</span>
                 <span>4PM-11PM</span>
               </li>
               <li className="flex justify-between gap-4">
-                <span>Fri-Sat</span>
-                <span>4PM-12AM</span>
-              </li>
-              <li className="flex justify-between gap-4">
                 <span>Sun</span>
-                <span>12PM-9PM</span>
+                <span>Closed</span>
               </li>
             </ul>
             <div className="mt-6 text-sm text-background/70">
